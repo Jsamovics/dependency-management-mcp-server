@@ -1,0 +1,19 @@
+{
+  "inputs": [
+    {
+      "type": "promptString",
+      "id": "sonatype-token",
+      "description": "Sonatype Guide API token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "sonatype-mcp": {
+      "type": "http",
+      "url": "https://mcp.guide.sonatype.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:sonatype-token}"
+      }
+    }
+  }
+}
